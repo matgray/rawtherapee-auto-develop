@@ -1,0 +1,9 @@
+[Exposure]
+Auto=true
+Clip=0.002
+Contrast=10
+Saturation=10
+Black=100
+HistogramMatching=false
+CurveMode=FilmLike
+Curve=1;0;0;0.11;0.09;0.32;0.43;0.66;0.87;1;1;
